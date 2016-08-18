@@ -1,4 +1,5 @@
 PHP-­‐SRePS
+[[/resources/pharmacy-sign.gif]]
 ===============
 
 - [[Home]] 
@@ -11,7 +12,8 @@ PHP-­‐SRePS
    * [[Initial Release Schedule ]]
    * [[Solution Direction]]
    * [[Quality Management ]]
-   * [[Resources]]
+   * [[Resources]]   
+
 ***
 
 - [[File Listing & Descriptions]]
