@@ -1,4 +1,4 @@
-PHP-­‐SRePS
+**PHP-­‐SRePS**
 [[/resources/pharmacy-sign.gif]]
 ===============
 
