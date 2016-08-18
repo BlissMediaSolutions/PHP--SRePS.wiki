@@ -15,7 +15,7 @@ PHP-­‐SRePS
 ***
 
 - [[File Listing & Descriptions]]
-- [[Development Timeline / Gantt Chart]]
+- [[Burn Chart]]
 - **Platform Models**
    * [[Technology Stack Diagram]]
    * [[MVC (Model View Controller) Diagram]]
