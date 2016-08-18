@@ -3,20 +3,15 @@ PHP-­‐SRePS
 
 - [[Home]] 
 - [[Team and title Details]]
-- [[Vision Board]]
-- **Project Vision >>**
-   * [[Executive Summary]]
-   * [[Problem]]
-   * [[Initial architecture]]
-   * [[Scope, initial requirements]]
-   * [[Cost estimation & Funding strategy]]
-   * [[Release plan]]
-   * [[Risks]]
-   * [[Assumptions]]
-   * [[Software development process]]
-   * [[Team Makeup / Resourcing Plan]]
-   * [[Communication plans]]
-
+- **Project Proposal >>**
+   * [[Background]]
+   * [[Scope]]
+   * [[Stakeholders]]
+   * [[Deliverables and schedule]]
+   * [[Initial Release Schedule ]]
+   * [[Solution Direction]]
+   * [[Quality Management ]]
+   * [[Resources]]
 ***
 
 - [[File Listing & Descriptions]]
@@ -26,7 +21,6 @@ PHP-­‐SRePS
    * [[MVC (Model View Controller) Diagram]]
    * [[Database Schema Diagram]]
 - **Software Models**
-   * [[Wire Frame diagrams]]
    * [[UML Diagram (Frontend)]]
    * [[UML Diagram (Backend)]]
 - **Developer Tools**
