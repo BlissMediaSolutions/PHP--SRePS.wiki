@@ -17,7 +17,10 @@
 ***
 
 - [[File Listing & Descriptions]]
-- [[Burn Chart]]
+- [[Burndown Charts]]
+- [[Trello Taskboard]]
+- [[Standup Minutes]]
+- [[Work Breakdown Structure]]
 - **Platform Models**
    * [[Technology Stack Diagram]]
    * [[MVC (Model View Controller) Diagram]]
