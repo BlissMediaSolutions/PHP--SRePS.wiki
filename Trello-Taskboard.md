@@ -1,0 +1,20 @@
+A Trello taskboard has been used to keep track of the tasks that the team is required to do during the life of the project, and in the current sprint. The columns are as follows:
+### Product Backlog
+Lists all items that are needed to meet the customer's requirements, regardless of whether they are completed or not, and regardless of whether they are in the current sprint.
+### Sprint Backlog Items
+Lists items that are planned to be completed in the current sprint, regardless of whether they are completed or not. These are duplicates of items in the Product Backlog.
+### To Do
+Subtasks of the current sprint's Backlog Items for which development has not yet commenced.
+### Doing
+Subtasks of the current sprint's Backlog Items that are currently under development.
+### Testing
+Subtasks of the current sprint's Backlog Items that are currently undergoing testing.
+### To Be Confirmed
+Subtasks of the current sprint's Backlog Items for which development has been completed and which are awaiting confirmation from the Product Owner.
+
+# Screenshots
+Screenshots have been taken of the Trello taskboard both before any cards were added, and during each day of the sprint.
+## Initial Screenshot
+![Initial Trello Screenshot](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/00-Initial-Screenshot.jpg)
+## Day 0 - 25/08/2016
+![Trello Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-00%2025_08_2016.png)
