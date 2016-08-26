@@ -1,0 +1,4 @@
+The team's progress is being tracked visually using a burndown chart, which is being generated using the [Burndown for Trello](https://www.burndownfortrello.com/) tool. This allows the team to easily see whether they are on track to finish the required tasks by the end of the sprint, and if not, allow them to take the necessary action.
+
+## Day 0 - 25/08/2016
+![Day 0 Burndown Chart](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Burndown/Day-00-25_08_2016.png)
