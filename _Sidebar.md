@@ -20,6 +20,7 @@
 - [[Burndown Charts]]
 - [[Trello Taskboard]]
 - [[Standup Minutes]]
+- [[Repository Changes]]
 - [[Work Breakdown Structure]]
 - **Platform Models**
    * [[Technology Stack Diagram]]
