@@ -1,0 +1,4 @@
+A [Github repository](https://github.com/BlissMediaSolutions/PHP--SRePS) was used to host the code for the project. Each day team members checked their code into the main branch, or worked in a separate branch and created a Pull Request to request that their code be merged into the main branch. Each day's progress is shown below:
+## Day 1 - 26/08/2016
+Note: a small amount of preparation and planning work was done before Day 1 - this is included in the screenshot below.
+![Repository Changes - Day 1](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-01-26_08_2016.png)
