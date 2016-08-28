@@ -5,3 +5,6 @@ The team's progress is being tracked visually using a burndown chart, which is b
 
 ## Day 1 - 26/08/2016
 ![Day 1 Burndown Chart](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Burndown/Day-01-26_08_2016.png)
+
+## Day 2 - 27/08/2016
+![Day 2 Burndown Chart](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Burndown/Day-02-27_08_2016.png)
