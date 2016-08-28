@@ -2,3 +2,6 @@ A [Github repository](https://github.com/BlissMediaSolutions/PHP--SRePS) was use
 ## Day 1 - 26/08/2016
 Note: a small amount of preparation and planning work was done before Day 1 - this is included in the screenshot below.
 ![Repository Changes - Day 1](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-01-26_08_2016.png)
+
+##Day 2 - 27/08/2016
+![Repository Changes - Day 2](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-02-27_08_2016.png)
