@@ -1,0 +1,3 @@
+People Health Pharmacy is currently operating under a paper based system for recording their sales data. PHP is finding difficulty in understanding their sales, the current manual system makes processing of data very time consuming, and they are frequently running out of in demand stock.
+
+The project proposes to deliver a software solution for recording and analysing sales data in the form of a web application.  
