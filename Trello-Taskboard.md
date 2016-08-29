@@ -22,3 +22,5 @@ Screenshots have been taken of the Trello taskboard both before any cards were a
 ![Trello Day 1](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-01%2026_08_2016.png)
 ## Day 2 - 27/08/2016
 ![Trello Day 2](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-02%2027_08_2016.png)
+## Day 3 - 29/08/2016
+![Trello Day 3](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-03%2029_08_2016.png)
