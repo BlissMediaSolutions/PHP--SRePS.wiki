@@ -4,10 +4,9 @@ Further to this consideration, the Web system would only be intranet based (not 
 
 While development of a quasi-POS (or even full POS system) as a web platform may be an unusual approach when considering well known Point of Sales systems such as MYOB Retail Basics or Manager, we do believe that a web based platform offers many advantages over the client-server approach used by MYOB, such as the ease of getting a new device to access the site or using the POS system.  Additionally, via running the Web Server virtualized, this offers a great ease with conducting backups, whereas backing up SQL Server databases (used by systems like MYOB) would most likely incur additional licensing fees for backup software.
 
-[[resources
+[[/resources/Technology Stack.png]]
 
 The Technology Stack Diagram, displays the ‘Stack’ approach our Web Based system would be utilizing.  At the bottom of the Stack, which would be the ‘Client Side’ or their Web Browser,  we’d be utilizing HTML Pages with BootStrap / AngularJS .
-
 
 The ‘Middle Layer’, which would be the Apache Web Server, would all be PHP & SQL Code.  The PHP Code would be a mixture of PHP Classes (for Object Orientation coding), while also having additional PHP Files which store miscellaneous PHP functions which don’t fall within the bounds of the PHP Objects. SQL Code (or ‘calls’ to the database), would be embedded within the PHP code, most likely occurring within an abstract PHP class, which would be inherited by other PHP Classes.
 Finally the top of the Stack, is the MySQL Database which is being queried via PHP Code from the Middle layer of the Stack.
