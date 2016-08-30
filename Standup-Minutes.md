@@ -11,7 +11,7 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Will upload minutes as plain text to slack at the end of each day. [LB]
 
 ##Day 2 - 27/08/2016
-* Merging into the master should be handle individually. [DW]
+* Merging into the master branch for Git should be handle individually. [DW]
 * Planning on expanding php classes and setting up Travis CI tonight. [DW]
 * Getting database testing set up took longer than expected. Will add more tests later [DE]
 * Have starting planning out a wireframe. Plan to have it completed and uploaded to the wiki as soon as possible.[LB]
