@@ -16,3 +16,20 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Getting database testing set up took longer than expected. Will add more tests later [DE]
 * Have starting planning out a wireframe. Plan to have it completed and uploaded to the wiki as soon as possible.[LB]
 * Looking into CodeCoverage Analysis over the next few days [DW]
+
+##Day 3 - 29/08/2016
+* Have been working on the Wiki; mostly copying across scope. [DW]
+* Plan on doing more backend work tonight. [DW]
+* Have completed database testing for database constraints. All are passing. [DE]
+* Also been working on the wiki. unlikely to have the chance to do much else. [DE]
+* Have been working on implemented the basic HTML, Angular and CSS for the front end. [LB]
+* Will hope to expand to the sales, report and product pages in the next day or two. [LB]
+
+##Day 4 - 30/08/2016
+* Added code coverage analysis via CodeCov. [DW]
+* Added Dbase functions for returning all the Product Groups & another function which returned all product items of a particular group. [DW]
+* Added Dbase function for returning all the product groups
+* Didn't do much else besides updating the wiki. [DE]
+* Unlikely to do more than updating wiki and attend todays meeting. [DE]
+* Spent time setting up the LAMP stack so I could test the front end was working correctly. [LB]
+* Created the add sale page, implemented some basic angular to mimic functionality for the time being. [LB]
