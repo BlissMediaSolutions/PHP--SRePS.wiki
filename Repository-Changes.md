@@ -14,3 +14,6 @@ Note: a small amount of preparation and planning work was done before Day 1 - th
 
 ##Day 5 - 31/08/2016
 ![Repository Changes - Day 5](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-05-31_08_2016.png)
+
+##Day 6 - 2/09/2016
+![Repository Changes - Day 6](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-06-02_09_2016.png)
