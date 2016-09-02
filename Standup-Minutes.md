@@ -33,3 +33,9 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Unlikely to do more than updating wiki and attend todays meeting. [DE]
 * Spent time setting up the LAMP stack so I could test the front end was working correctly. [LB]
 * Created the add sale page, implemented some basic angular to mimic functionality for the time being. [LB]
+
+##Day 5 - 31/08/2016
+* Nothing done apart from updating wiki and documentation. [DE]
+* Fixed some typos and wrote a few more tests. [DW]
+* Also updated the wiki, adding information about the PHP Unit Tests. [DW]
+* Starting working on a new front end. New design and implementing angular. [LP]
