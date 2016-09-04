@@ -39,3 +39,25 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Fixed some typos and wrote a few more tests. [DW]
 * Also updated the wiki, adding information about the PHP Unit Tests. [DW]
 * Starting working on a new front end. New design and implementing angular. [LP]
+
+##Day 6 - 02/08/2016
+* Created updates for back-end/front-end communication. [DW]
+* Made progress on Angular calling PHP functions. Products are now populated from the database. [DE]
+* Finished implementing the add sale page and the relevant angular. It needs a little polish but is functional as is. [LB]
+
+##Day 7 - 03/08/2016
+* After another attempt at Angular/JSON, add sale is working as it should.[DE]
+* Made favicon and edited HTML to implement it.[DW]
+* No progress was made. Looked into possible Unit tests for Angular. [LB]
+
+##Day 8 - 05/08/2016
+* Started working on Back-end for sales display. [DW]
+// More here
+* Started working on the report pages. Completed for GUI as well as relevant AngularJS for each. [LB]
+* Implemented CSV generation. Will look into adding end-to-end communication if I get time over the next day or two. [LB]
+
+##Day 9 - 06/08/2016
+*
+
+##Day 10 - 07/08/2016
+*
