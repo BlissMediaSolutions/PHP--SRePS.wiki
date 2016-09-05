@@ -48,11 +48,11 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 ##Day 7 - 03/08/2016
 * After another attempt at Angular/JSON, add sale is working as it should.[DE]
 * Made favicon and edited HTML to implement it.[DW]
+* Started working on Back-end for sales display (Display All Sales)  [DW]
 * No progress was made. Looked into possible Unit tests for Angular. [LB]
 
 ##Day 8 - 05/08/2016
-* Started working on Back-end for sales display. [DW]
-// More here
+* finished working on Back-end for sales display by adding SQL queries for weekly & monthly sales [DW]
 * Started working on the report pages. Completed for GUI as well as relevant AngularJS for each. [LB]
 * Implemented CSV generation. Will look into adding end-to-end communication if I get time over the next day or two. [LB]
 
