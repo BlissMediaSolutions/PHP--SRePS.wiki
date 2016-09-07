@@ -52,12 +52,17 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * No progress was made. Looked into possible Unit tests for Angular. [LB]
 
 ##Day 8 - 05/08/2016
-* finished working on Back-end for sales display by adding SQL queries for weekly & monthly sales [DW]
+* Finished working on Back-end for sales display by adding SQL queries for weekly & monthly sales [DW]
+* Have been working on the pHP calls for displaying All, weekly and monthly sales. They should all be working okay now. [DW]
+* Completed working on deleting sales. Appears to be totally functional. [DE]
+* Will start working on connecting display sales to the back-end. [DE]
 * Started working on the report pages. Completed for GUI as well as relevant AngularJS for each. [LB]
 * Implemented CSV generation. Will look into adding end-to-end communication if I get time over the next day or two. [LB]
 
 ##Day 9 - 06/08/2016
-*
+* Have been working on a lot of PHP debugging as well as extending the PHP function and the relevant tests. [DW]
+* Finished working on Displaying sales. There was a Angular bug regarding displaying the date, fixed by attaching the date to a property of a scope variable. [DE]
+* Looking into getting Angular Unit tests set up for the project. Not having a great deal of luck, particularly in finding a solution involving TravisCI integration.[LB]
 
 ##Day 10 - 07/08/2016
-*
+* Added some basic validation, so that in the Add Sales screen, only products with Qty greater than 0 will be displayed. [DW]
