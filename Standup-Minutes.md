@@ -66,3 +66,5 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 
 ##Day 10 - 07/08/2016
 * Added some basic validation, so that in the Add Sales screen, only products with Qty greater than 0 will be displayed. [DW]
+* Deleted code for certain PHP functions as they used the wrong approach. Will refactor during sprint #2. [DW]
+* Continued to try and get AngularJS unit testing set up. A lot of difficulties in getting the different frameworks loaded into the project as well as node.js to function appropriately. [LB]
