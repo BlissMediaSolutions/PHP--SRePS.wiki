@@ -21,6 +21,7 @@
 - [[Trello Taskboard]]
 - [[Standup Minutes]]
 - [[Repository Changes]]
+- [[Git Guidelines]]
 - [[Work Breakdown Structure]]
 - **Platform Models**
    * [[Technology Stack Diagram]]
