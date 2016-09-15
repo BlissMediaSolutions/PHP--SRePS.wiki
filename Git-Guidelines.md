@@ -1,4 +1,4 @@
-# Sprint 2 Git Guidelines
+#Git Guidelines
 ### Guidelines for using git
 
 ## Commits
@@ -12,7 +12,7 @@ _Suggestion: Using keywords such as “adds” and “changes” at the beginnin
 ## Branches
 
 ![Progressive-Stability Branching](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/prog-stab-branching.png)
-Progressive-stability branching
+_Progressive-stability branching_
 
 The master branch should be accepted as the completed product branch. A separate branch should be used for the development of the software, only being pulled into the master when the software is in a completed, shippable state.
 All new branches should be made from the “develop” branch, where new tasks can be attempted and implemented. 
