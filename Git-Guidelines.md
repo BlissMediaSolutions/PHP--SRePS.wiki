@@ -11,7 +11,7 @@ _Suggestion: Using keywords such as “adds” and “changes” at the beginnin
 
 ## Branches
 
-[image]
+![Progressive-Stability Branching](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/prog-stab-branching.png)
 Progressive-stability branching
 
 The master branch should be accepted as the completed product branch. A separate branch should be used for the development of the software, only being pulled into the master when the software is in a completed, shippable state.
