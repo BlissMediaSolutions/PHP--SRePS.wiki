@@ -1,4 +1,5 @@
 A [Github repository](https://github.com/BlissMediaSolutions/PHP--SRePS) was used to host the code for the project. Each day team members checked their code into the main branch, or worked in a separate branch and created a Pull Request to request that their code be merged into the main branch. Each day's progress is shown below:
+#Sprint 1
 ## Day 1 - 26/08/2016
 Note: a small amount of preparation and planning work was done before Day 1 - this is included in the screenshot below.
 ![Repository Changes - Day 1](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-01-26_08_2016.png)
@@ -29,3 +30,8 @@ Note: a small amount of preparation and planning work was done before Day 1 - th
 
 ##Day 10 - 7/09/2016
 ![Repository Changes - Day 10](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-10_07_09_2016.png)
+
+#Sprint 2
+For Sprint 2, a different strategy was used, where feature branches were merged into a new Development branch rather than the Master branch. The Master branch will only contain Release Candidates - that is, reasonably stable, shippable products that should ideally exist at the end of each sprint. This will allow urgent bugs to be fixed if the Master branch has been deployed to production.
+##Day 1 - 22/09/2016
+![Repository Changes - Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-00_22_09_2016.png)
