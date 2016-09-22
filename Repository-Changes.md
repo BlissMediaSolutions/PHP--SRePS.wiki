@@ -33,5 +33,5 @@ Note: a small amount of preparation and planning work was done before Day 1 - th
 
 #Sprint 2
 For Sprint 2, a different strategy was used, where feature branches were merged into a new Development branch rather than the Master branch. The Master branch will only contain Release Candidates - that is, reasonably stable, shippable products that should ideally exist at the end of each sprint. This will allow urgent bugs to be fixed if the Master branch has been deployed to production.
-##Day 1 - 22/09/2016
-![Repository Changes - Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-00_22_09_2016.png)
+##Day 0 - 22/09/2016
+![Repository Changes - Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-00-22_09_2016.png)
