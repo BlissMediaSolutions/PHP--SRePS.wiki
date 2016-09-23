@@ -42,3 +42,5 @@ Screenshots have been taken of the Trello taskboard both before any cards were a
 #Sprint 2
 ## Day 0 - 22/09/2016
 ![Trello Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-00%2022_09_2016.png)
+## Day 1 - 23/09/2016
+![Trello Day 1](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-01%2023_09_2016.png)
