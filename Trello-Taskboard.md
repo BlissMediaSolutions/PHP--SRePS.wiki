@@ -12,8 +12,8 @@ Subtasks of the current sprint's Backlog Items that are currently undergoing tes
 ### To Be Confirmed
 Subtasks of the current sprint's Backlog Items for which development has been completed and which are awaiting confirmation from the Product Owner.
 
-# Screenshots
-Screenshots have been taken of the Trello taskboard both before any cards were added, and during each day of the sprint.
+Screenshots have been taken of the Trello taskboard both before any cards were added, and during each day of the sprints.
+#Sprint 1
 ## Initial Screenshot
 ![Initial Trello Screenshot](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/00-Initial-Screenshot.jpg)
 ## Day 0 - 25/08/2016
@@ -38,3 +38,7 @@ Screenshots have been taken of the Trello taskboard both before any cards were a
 ![Trello Day 9](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-09%2006_09_2016.png)
 ## Day 10 - 7/09/2016
 ![Trello Day 10](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-10%2007_09_2016.png)
+
+#Sprint 2
+## Day 0 - 22/09/2016
+![Trello Day 0](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-00%2022_09_2016.png)
