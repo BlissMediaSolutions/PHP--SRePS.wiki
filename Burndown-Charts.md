@@ -37,3 +37,6 @@ The team's progress is being tracked visually using a burndown chart, which is b
 #Sprint 2
 ## Day 0 - 22/09/2016
 ![Day 0 Burndown Chart](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Burndown/Day-00-22_09_2016.png)
+
+## Day 1 - 23/09/2016
+![Day 1 Burndown Chart](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Burndown/Day-01-23_09_2016.png)
