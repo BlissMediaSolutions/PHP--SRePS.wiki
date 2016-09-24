@@ -1,6 +1,7 @@
 Standup meetings were conducted via Slack each working day of the Sprint. Minutes have been compiled and are as follows:
 
 _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB' refers to Luke Bayliss)_
+#Sprint 1
 ##Day 1 - 26/08/2016
 * Post charts and relevant images on Github? [DW]
 * Initial Schema design and SQL script complete. Added triggers in place of check constrains. [DE]
@@ -68,3 +69,23 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Added some basic validation, so that in the Add Sales screen, only products with Qty greater than 0 will be displayed. [DW]
 * Deleted code for certain PHP functions as they used the wrong approach. Will refactor during sprint #2. [DW]
 * Continued to try and get AngularJS unit testing set up. A lot of difficulties in getting the different frameworks loaded into the project as well as node.js to function appropriately. [LB]
+
+#Sprint 2
+##Day 1 - 23/09/2016
+* Added ability to edit individual salelines. [DE]
+* Made a few changes to DB triggers. [DE]
+* Almost completed SQL query for predicting stock to order. [DW]
+* Starting working on Predictions GUI [LB]
+
+##Day 2 - 24/09/2016
+* Helped write SQL query for sales predictions. [DE]
+* Committed competed code for Predictions GUI, planning to move onto product GUI's next. [LB]
+
+##Day 3 - 26/09/2016
+* 
+
+##Day 4 - 27/09/2016
+* 
+
+##Day 5 - 28/09/2016
+* 
