@@ -48,3 +48,5 @@ Screenshots have been taken of the Trello taskboard both before any cards were a
 ![Trello Day 2](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-02%2024_09_2016.png)
 ## Day 3 - 26/09/2016
 ![Trello Day 3](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-03%2026_09_2016.png)
+## Day 4 - 27/09/2016
+![Trello Day 4](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Trello/Day-04%2027_09_2016.png)
