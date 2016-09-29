@@ -80,12 +80,18 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 ##Day 2 - 24/09/2016
 * Helped write SQL query for sales predictions. [DE]
 * Committed competed code for Predictions GUI, planning to move onto product GUI's next. [LB]
+* Okies, Order Prediction is updated to display all products (regardless of whether there was any sales in the last 4 weeks), also added a column to display the current Qty on Hand for a product. [DW]
 
 ##Day 3 - 26/09/2016
-* 
+* Today’s standup update: nothing done today unfortunately, have a mid-semester exam tomorrow which is getting a lot of my attention. [DE]
+* Started working on the product UI, set up the HTML to continue work on Wednesday. [LB]
 
 ##Day 4 - 27/09/2016
-* 
+* Some values currently display as 'Null', so I'll look at adjusting it tonite after the lecture, so that null values display as 0 (zero). [DW]
+* Unfortunately my earlier plans have not gone too well and I won’t be able to do further work tonight. [DE]
+* Next opportunity for substantive work is Friday (and due to no classes I should be able to get a lot done). [DE]
+* Couldn't find the time to make any real contribution to the system today. Will have some time tomorrow spare to work on the product UI. [LB]
 
 ##Day 5 - 28/09/2016
-* 
+* I honestly think adding a boolean field to the database as to whether the product is 'active' is the best approach for deleting a product.  When they "delete" the product it makes it 'inactive'. [DW]
+* Worked on the product UI to get as much done as possible. I've committed the code as what should be a good, functional, starting point for the UI. [LB]
