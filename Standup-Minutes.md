@@ -95,3 +95,20 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 ##Day 5 - 28/09/2016
 * I honestly think adding a boolean field to the database as to whether the product is 'active' is the best approach for deleting a product.  When they "delete" the product it makes it 'inactive'. [DW]
 * Worked on the product UI to get as much done as possible. I've committed the code as what should be a good, functional, starting point for the UI. [LB]
+
+##Day 6 - 30/09/2016
+* completed add/edit/delete products end-to-end. [DE]
+* went thru the PHP logs on the Server to identify any major PHP bugs in the code - which is how i identified the php validation in AddEditProduct. [DW]
+* Worked on the validation for the adding of sales. Will move onto validation for products next.[LB]
+
+##Day 7 - 1/10/2016
+* completed the validation for the product form. Noticed a few of the other validation tasks were inadvertently completed by the other tasks and/or were unnecessary. [LB]
+
+##Day 8 - 3/10/2016
+*
+
+##Day 9 - 4/10/2016
+*
+
+##Day 10 - 5/10/2016
+*
