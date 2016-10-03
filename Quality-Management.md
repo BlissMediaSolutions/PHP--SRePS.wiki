@@ -12,6 +12,6 @@ Shippable product is thoroughly tested. Peer review conducted, Usability and Acc
 
 These points have been developed after consulting the ISO 25010 Quality Model, a diagram of which is shown below. The characteristics and sub-characteristics within this Quality Model will continue to be consulted throughout the project.
 
-[[images/image.jpg]]
+[[/resources/image.jpg]]
 (source: http://iso25000.com/index.php/en/iso-25000-standards/iso-25010?limit=3&limitstart=0)
 
