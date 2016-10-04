@@ -23,6 +23,6 @@ __4)__  Click on the button marked `Go` in the bottom right hand corner
    
 __5)__  Assuming there were no bugs in the SQL Script, then it should have successfully run, and given you a screen like that above.
    
-__6)__  To confirm your Book-Xchange Database was created successfully, click on the button marked `Databases`, and you should now see one named _BOOKXCHANGE_
+__6)__  To confirm your Book-Xchange Database was created successfully, click on the button marked `Databases`, and you should now see one named _php_SRePS_
    
 [[resources/PHPMyAdmin4.jpg]]
