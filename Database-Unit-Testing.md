@@ -9,7 +9,7 @@ Then go to the folder with the PHP-SRePS website via: `cd var/www/PHPS`
 If your unsure of your current folder at any time, just type: `ls -al`
 
 Once in the Web Site folder, you'll need to create the XML file based on the Empty Database;   
-`mysqldump --xml -t -u root --password=[password] phpsreps > file.xml`   
+`mysqldump --xml -t -u root --password=[password] php_SRePS > file.xml`   
 And replace `[password]` with your MySQL password.
  Then you just need to simply run;   
 `phpunit tests/DatabaseTestBase` where DatabaseTestBase is the name of your Database Unit Test Class.
