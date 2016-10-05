@@ -59,3 +59,6 @@ For Sprint 2, a different strategy was used, where feature branches were merged 
 
 ##Day 8 - 03/10/2016
 ![Repository Changes - Day 8](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-08_03_10_2016.png)
+
+##Day 9 - 04/10/2016
+![Repository Changes - Day 9](https://raw.githubusercontent.com/wiki/BlissMediaSolutions/PHP--SRePS/resources/Screenshots/Repository/Day-09-04_10_2016.png)
