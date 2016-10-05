@@ -102,13 +102,19 @@ _(note: 'DW' refers to Danielle Walker, 'DE' refers to Daniel Elkington and 'LB'
 * Worked on the validation for the adding of sales. Will move onto validation for products next.[LB]
 
 ##Day 7 - 1/10/2016
+* Performed some maintenance on the order forecasting page. [DW]
+* Didn't get anything done today. Will attempt end to end for predictions tomorrow. [DE]
 * completed the validation for the product form. Noticed a few of the other validation tasks were inadvertently completed by the other tasks and/or were unnecessary. [LB]
 
 ##Day 8 - 3/10/2016
-*
+* Finished working on the end-to-end code for order predictions[DE] 
+* Made some modifications to the homepage template and display [DW]
+* Didn't get the chance to do any work today. [LB]
 
 ##Day 9 - 4/10/2016
-*
+* Did some wiki updates filling out some empty pages to make sure everything up to date. [DW]
+* Furthered the form validations. Added fix for the footer bug with the UI. Not a perfect solution but should be functional for Wednesdays demonstration. [DE]
+* Started working on the usability testing for the various forms in our system. Went with a quick and dirty approach given the little time remaining. [LB]
 
 ##Day 10 - 5/10/2016
-*
+* Made some changed to the information display across the site regarding the issues uncovered by yesterdays usability testing. [LB]
