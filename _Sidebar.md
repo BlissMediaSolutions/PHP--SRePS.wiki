@@ -33,6 +33,7 @@
 - **Developer Tools**
    * [[Setting up a LAMP Stack for Development]]
    * [[Setting up the Database in MySQL]]
+   * [[Setting up PHP Metrics for Quality Analysis]]
 - **Unit Testing** 
    * [[Front-End Unit Testing]]
    * [[Back-End Unit Testing]]
