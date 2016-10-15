@@ -1,10 +1,16 @@
 PHP Metrics provides metrics of PHP code based upon quality, maintainability, cohesion, etc.
 This can easily be installed on the LAMP stack, from where you can then generate a report of your PHP code.
 
-From the Bash prompt of your LAMP Stack, enter the following commands - this will install Composer & PHP Metrics :   
+From the Bash prompt of your LAMP Stack, enter the following commands - this will initially install Composer:      
 `cd /usr/src`   
 `sudo apt-get install curl php5-cli`   
 `curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer`   
+
+Once Composer is installed, setup PHPMetrics by the following commands at Bash:   
+`wget https://github.com/phpmetrics/PhpMetrics/raw/master/build/phpmetrics.phar`   
+`chmod +x phpmetrics.phar`   
+`mv phpmetrics.phar /usr/local/bin/phpmetrics`
+
 then verify this was installed correctly, by checking the version of PHPMetric via the following command:      
 `phpmetrics --version`   
    
