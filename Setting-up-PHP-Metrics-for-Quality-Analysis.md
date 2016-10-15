@@ -11,6 +11,9 @@ then verify this was installed correctly, by checking the version of PHPMetric v
 Once we have confirmed that Composer and phpmetrics has been installed globally, we can then generate a HTML report.  To produce this report, from the Bash command enter:   
 `phpmetrics --report-html=/var/www/PHPS/Myreport.html /var/www/PHPS/php`   
 where `html=/var/www/PHPS/Myreport.html` is the name and location where the HTML report will be created,   
-and `/var/www/PHPS/php` is the location of the PHP files to be analysed for the report.
+and `/var/www/PHPS/php` is the location of the PHP files to be analysed for the report.   
+   
+Further information about PHPMetrics, can be found here;
+http://www.phpmetrics.org/
 
 
